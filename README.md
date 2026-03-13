@@ -181,6 +181,20 @@ src
 
 ---
 
+## Run the project
+
+1. Clone repository
+git clone <repo-url>
+
+2. Set GitHub token
+export GITHUB_TOKEN=your_token
+
+3. Run backend
+./gradlew bootRun
+
+4. Open API
+http://localhost:3001/api/v1/access-report?org=<organization>
+
 ## Author
 
 Akshat Mishra
